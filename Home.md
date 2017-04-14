@@ -1,4 +1,4 @@
-# Docs
+# Thor Documentation
 
 ## LICENSE
 [LICENSE](https://github.com/jobtalk/thor/wiki/LICENSE)
