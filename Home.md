@@ -12,3 +12,4 @@
     * このWikiについて
 * [インストール方法](https://github.com/jobtalk/thor/wiki/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95)
 * [はじめてのデプロイ](https://github.com/jobtalk/thor/wiki/はじめてのデプロイ)
+* [設定ファイルの暗号化について](https://github.com/jobtalk/thor/wiki/設定ファイルの暗号化について)
