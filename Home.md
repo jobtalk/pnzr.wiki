@@ -14,4 +14,5 @@
 * [はじめてのデプロイ](https://github.com/jobtalk/thor/wiki/はじめてのデプロイ)
 * [既存のELBを使用してデプロイする](https://github.com/jobtalk/thor/wiki/既存のELBを使用してデプロイする)
 * [設定ファイルの分割について](https://github.com/jobtalk/thor/wiki/設定ファイルの分割について)
+* [thorを最新のバージョンにアップデートする](https://github.com/jobtalk/thor/wiki/thor%E3%82%92%E6%9C%80%E6%96%B0%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%81%AB%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88%E3%81%99%E3%82%8B)
 * [設定ファイルの暗号化について](https://github.com/jobtalk/thor/wiki/設定ファイルの暗号化について)
